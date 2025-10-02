@@ -1,2 +1,2 @@
-print('Hello Suzuko')
+print('Hello Suzuko:main')
 print('Hello Wai')
